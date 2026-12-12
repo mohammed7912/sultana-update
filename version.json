@@ -1,1 +1,5 @@
-{"v": "2.0.371", "url": "https://github.com/mohammed7912/sultana-update/blob/main/accounting.html", "notes": "إصلاح: تحريك الصفحة باللمس فوق الجداول على الهاتف"}
+{
+  "v": "2.0.372",
+  "url": "https://github.com/mohammed7912/sultana-update/blob/main/accounting.html",
+  "notes": "تصحيح الفواتير القديمة المسجّلة آجلاً على «عميل نقدي»: شريط تنبيه في سجل الفواتير وزر «تصحيحها» (تحويل إلى نقدي أو نقل لعميل محدد)."
+}
